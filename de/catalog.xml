@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="DE" language="de" currency="EUR">
-  <generatedAt>2026-12-09T09:49:03.073Z</generatedAt>
+  <generatedAt>2026-12-09T17:00:14.261Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
   <products count="11">
     <product id="shopify:15864859492686" status="active">

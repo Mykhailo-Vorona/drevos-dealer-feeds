@@ -4,7 +4,7 @@
   "market": "PL",
   "language": "pl",
   "currency": "PLN",
-  "generated_at": "2026-12-09T09:49:03.073Z",
+  "generated_at": "2026-12-09T17:00:14.261Z",
   "statuses": [
     "active",
     "deleted"
@@ -188,7 +188,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -380,7 +380,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -584,7 +584,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -771,7 +771,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -958,7 +958,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -1140,7 +1140,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -1322,7 +1322,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     },
     {
@@ -1502,7 +1502,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:09+01:00",
       "deleted_at": null
     },
     {
@@ -1706,7 +1706,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:09+01:00",
       "deleted_at": null
     },
     {
@@ -1911,7 +1911,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:09+01:00",
       "deleted_at": null
     },
     {
@@ -2109,7 +2109,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:09+01:00",
       "deleted_at": null
     },
     {
@@ -2281,7 +2281,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-09T10:52:25+01:00",
+      "source_updated_at": "2026-12-09T18:05:08+01:00",
       "deleted_at": null
     }
   ]

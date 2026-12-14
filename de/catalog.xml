@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="DE" language="de" currency="EUR">
-  <generatedAt>2026-12-13T18:00:49.997Z</generatedAt>
+  <generatedAt>2026-12-14T19:39:39.525Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
   <products count="11">
     <product id="shopify:15864859492686" status="active">
@@ -802,7 +802,7 @@ Lieferung und Support
         <attribute name="Stromversorgung">220–240 V~, 50 Hz, einphasig</attribute>
         <attribute name="Räuchergenerator">Bis zu 8 Stunden pro Spänefüllung</attribute>
         <attribute name="Material des Gehäuses">Lindenholz 16 mm + Beschichtung auf Wasserbasis</attribute>
-        <attribute name="Material der Kammer">Edelstahl</attribute>
+        <attribute name="Material der Kammer">Holz</attribute>
         <attribute name="Einsatzbereich">Haus, Garten, Grundstück, Kleingarten, Terrasse</attribute>
       </attributes>
       <kit>

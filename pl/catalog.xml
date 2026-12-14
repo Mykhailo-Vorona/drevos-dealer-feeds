@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="PL" language="pl" currency="PLN">
-  <generatedAt>2026-12-13T18:00:49.997Z</generatedAt>
+  <generatedAt>2026-12-14T19:39:39.525Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
   <products count="12">
     <product id="shopify:15865010389326" status="active">
@@ -1307,7 +1307,7 @@ Zakup z fakturą VAT, 24 miesiące gwarancji, polska obsługa i serwis w Polsce.
         <attribute name="Zasilanie">220–240 V~, 50 Hz, jednofazowe</attribute>
         <attribute name="Generator dymu">Do 8 godzin na jednym załadunku zrębków</attribute>
         <attribute name="Materiał obudowy">Lipa 16 mm + powłoka na bazie wody</attribute>
-        <attribute name="Materiał komory">Stal nierdzewna</attribute>
+        <attribute name="Materiał komory">Drewno</attribute>
         <attribute name="Format użycia">Dom, ogród, działka, ROD, taras</attribute>
       </attributes>
       <kit>

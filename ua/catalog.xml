@@ -1,8 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="UA" language="uk" currency="UAH">
-  <generatedAt>2026-12-23T10:26:17.478Z</generatedAt>
+  <generatedAt>2026-12-24T10:14:49.975Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
-  <products count="18">
+  <products count="20">
+    <product id="weblium:626580fe-106f-42a7-a3ae-0eddaa9c2f26" status="active">
+      <sourceId>626580fe-106f-42a7-a3ae-0eddaa9c2f26</sourceId>
+      <platform>Weblium</platform>
+      <modelKey></modelKey>
+      <handle>degidrator-uteplenij-burevij-na-210l</handle>
+      <url>https://drevos.ua/shop/degidrator-uteplenij-burevij-na-210l</url>
+      <title>Дегідратор утеплений Буревій на 210л</title>
+      <vendor>DREVOS</vendor>
+      <productType>Дегідратор</productType>
+      <descriptionHtml>&lt;span style=&quot;display:block&quot;&gt;Дегідратор БУРЕВІЙ 210 л — це потужне та надійне обладнання, створене для професійного сушіння продуктів із гарантованою якістю та стабільністю результатів.&lt;/span&gt;&lt;span style=&quot;display:block&quot;&gt;Камера об’ємом 210 літрів дозволяє обробляти великі партії за один цикл, забезпечуючи ефективність навіть у безперервному виробництві.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;Корпус виконаний із нержавіючої сталі, що гарантує довговічність і легкість обслуговування.&lt;/span&gt;&lt;span style=&quot;display:block&quot;&gt;Температурний діапазон від 20 до 80°C забезпечує гнучкість для роботи з різними видами продуктів — від фруктів та овочів до м’яса, риби й зелені.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;Вбудований вентилятор та спеціальна конструкція задньої стінки гарантують рівномірний розподіл повітря всередині камери, а таймер до 99 годин дозволяє точно налаштувати тривалість процесу.&lt;/span&gt;&lt;span style=&quot;display:block&quot;&gt;Модель оснащена дев’ятьма тефлоновими сітками, регулятором обертів вентилятора та термоконтролером, що дає змогу адаптувати сушіння під будь-які потреби.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;БУРЕВІЙ 210 — це інструмент для бізнесів, які прагнуть стабільної якості, високої продуктивності та економічного використання ресурсів.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;🔸 Переваги моделі:&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;1. Велика місткість - дозволяє одночасно сушити значні партії продуктів.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;2. Міцна конструкція - корпус із нержавіючої сталі — довговічність і гігієнічність.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;3. Точний контроль - регулювання температури (20–80°C) і таймер до 99 годин.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;4. Ефективна циркуляція повітря - вентилятор і продумана система потоків гарантують рівномірне сушіння.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;5. Висока продуктивність - дев’ять тефлонових сіток забезпечують велику площу для розміщення продуктів.&lt;/span&gt;</descriptionHtml>
+      <descriptionText>Дегідратор БУРЕВІЙ 210 л — це потужне та надійне обладнання, створене для професійного сушіння продуктів із гарантованою якістю та стабільністю результатів.Камера об’ємом 210 літрів дозволяє обробляти великі партії за один цикл, забезпечуючи ефективність навіть у безперервному виробництві.
+Корпус виконаний із нержавіючої сталі, що гарантує довговічність і легкість обслуговування.Температурний діапазон від 20 до 80°C забезпечує гнучкість для роботи з різними видами продуктів — від фруктів та овочів до м’яса, риби й зелені.
+Вбудований вентилятор та спеціальна конструкція задньої стінки гарантують рівномірний розподіл повітря всередині камери, а таймер до 99 годин дозволяє точно налаштувати тривалість процесу.Модель оснащена дев’ятьма тефлоновими сітками, регулятором обертів вентилятора та термоконтролером, що дає змогу адаптувати сушіння під будь-які потреби.
+БУРЕВІЙ 210 — це інструмент для бізнесів, які прагнуть стабільної якості, високої продуктивності та економічного використання ресурсів.
+🔸 Переваги моделі:
+1. Велика місткість - дозволяє одночасно сушити значні партії продуктів.
+2. Міцна конструкція - корпус із нержавіючої сталі — довговічність і гігієнічність.
+3. Точний контроль - регулювання температури (20–80°C) і таймер до 99 годин.
+4. Ефективна циркуляція повітря - вентилятор і продумана система потоків гарантують рівномірне сушіння.
+5. Висока продуктивність - дев’ять тефлонових сіток забезпечують велику площу для розміщення продуктів.</descriptionText>
+      <categories><category>Коптильні з нержавіючої сталі</category></categories>
+      <tags></tags>
+      <attributes>
+        <attribute name="Зовнішні розміри">94х73х66 см</attribute>
+        <attribute name="Внутрішні розміри">60х58х60 см</attribute>
+        <attribute name="Об’єм">210л</attribute>
+        <attribute name="Виготовлено з">нержавіюча сталь</attribute>
+        <attribute name="Діапазон таймеру">від 5 хвилин до 99 годин</attribute>
+        <attribute name="Діапазон температур">від 20 до 80 °C</attribute>
+        <attribute name="Потужність">2.1 кВт</attribute>
+        <attribute name="Комплектація">Вбудований вентилятор, Вбудований тен Тефлонові сітки 9 шт, Унікальна задня стінка, для рівномірного повітропотоку, Вбудований термоконтролер, Регулятор обертів вентилятора, Заслінка закриття вентилятора, Оглядове вікно, Таймер вимкнення</attribute>
+      </attributes>
+      <kit>
+
+      </kit>
+      <images>
+        <image position="1"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F14337b07-6f96-48af-9a63-13ca6a1b8eed%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="2"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F65ed3d37-b0dc-4f5a-a041-5dc7e15fb233%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="3"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fb00b22a2-414b-420e-a48f-cd9cfedab052%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="4"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F7e939225-214a-4e3a-bd3e-d26346c2e11a%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="5"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F2c3afd09-a720-446c-84ab-6165da07238e%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="6"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fbbe01c8d-8372-4349-a17d-30f33dc6f6cc%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="7"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fc3ffa421-a3c3-4f54-a5bd-a332c3492004%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+        <image position="8"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F3485425b-3253-4054-9f85-6398e3af0636%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Дегідратор утеплений Буревій на 210л</alt></image>
+      </images>
+      <options>
+
+      </options>
+      <variants>
+        <variant id="1f416579-b291-4ca9-893c-da547a8cb840">
+          <sku>Буревійна210л</sku>
+          <ean></ean>
+          <title>Default</title>
+          <price currency="UAH">66800.00</price>
+          <compareAtPrice></compareAtPrice>
+          <options></options>
+        </variant>
+      </variants>
+    </product>
+    <product id="weblium:154d5849-0a7f-4471-af40-edae689a3b78" status="active">
+      <sourceId>154d5849-0a7f-4471-af40-edae689a3b78</sourceId>
+      <platform>Weblium</platform>
+      <modelKey></modelKey>
+      <handle>klimatichna-kamera-climate-tech-40</handle>
+      <url>https://drevos.ua/shop/klimatichna-kamera-climate-tech-40</url>
+      <title>Кліматична камера CLIMATE TECH 40</title>
+      <vendor>DREVOS</vendor>
+      <productType>Кліматична камера</productType>
+      <descriptionHtml>&lt;span style=&quot;display:block&quot;&gt;CLIMATE TECH 40 — це сучасне рішення для підприємств, які прагнуть забезпечити стабільні умови дозрівання, сушіння або зберігання м’ясних, ковбасних і сирних виробів.&lt;/span&gt;&lt;span style=&quot;display:block&quot;&gt;Камера об’ємом 340 літрів дозволяє завантажувати до 40 кг продукції за цикл, підтримуючи точний контроль температури (6–16°C) і вологості (30–90%).&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;Конструкція з нержавіючої сталі, система конвекції, вентилятор, осушувач та кварцова лампа забезпечують рівномірний мікроклімат і стерильність у камері.&lt;/span&gt;&lt;span style=&quot;display:block&quot;&gt;Інтуїтивний блок управління дозволяє зручно налаштовувати параметри, адаптуючи процес під будь-який тип продукції.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;CLIMATE TECH 40 — це надійність, стабільність і точність, які допомагають підвищити якість продукції, скоротити втрати та збільшити рентабельність виробництва.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;🔸 Переваги моделі:&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;1. Велика місткість - оптимальна для роботи з великими партіями продукції.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;2. Точний кліматичний контроль - налаштування температури та вологості з точністю до 1%.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;3. Надійність і довговічність - корпус із нержавіючої сталі, стійкий до корозії.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;4. Стабільні умови - система конвекції, вентилятор, осушувач і кварцова лампа для стерильності.&lt;/span&gt;&lt;br /&gt;&lt;span style=&quot;display:block&quot;&gt;5. Зручне керування - простий інтерфейс для швидкого налаштування параметрів і контролю процесу.&lt;/span&gt;</descriptionHtml>
+      <descriptionText>CLIMATE TECH 40 — це сучасне рішення для підприємств, які прагнуть забезпечити стабільні умови дозрівання, сушіння або зберігання м’ясних, ковбасних і сирних виробів.Камера об’ємом 340 літрів дозволяє завантажувати до 40 кг продукції за цикл, підтримуючи точний контроль температури (6–16°C) і вологості (30–90%).
+Конструкція з нержавіючої сталі, система конвекції, вентилятор, осушувач та кварцова лампа забезпечують рівномірний мікроклімат і стерильність у камері.Інтуїтивний блок управління дозволяє зручно налаштовувати параметри, адаптуючи процес під будь-який тип продукції.
+CLIMATE TECH 40 — це надійність, стабільність і точність, які допомагають підвищити якість продукції, скоротити втрати та збільшити рентабельність виробництва.
+🔸 Переваги моделі:
+1. Велика місткість - оптимальна для роботи з великими партіями продукції.
+2. Точний кліматичний контроль - налаштування температури та вологості з точністю до 1%.
+3. Надійність і довговічність - корпус із нержавіючої сталі, стійкий до корозії.
+4. Стабільні умови - система конвекції, вентилятор, осушувач і кварцова лампа для стерильності.
+5. Зручне керування - простий інтерфейс для швидкого налаштування параметрів і контролю процесу.</descriptionText>
+      <categories><category>Коптильні з нержавіючої сталі</category></categories>
+      <tags></tags>
+      <attributes>
+        <attribute name="Внутрішні розміри">52х50х130 см</attribute>
+        <attribute name="Зовнішні розміри">66х65х195 см</attribute>
+        <attribute name="Об’єм">340л</attribute>
+        <attribute name="Завантаження за 1 раз">до 40 кг</attribute>
+        <attribute name="Виготовлено з">нержавіюча сталь</attribute>
+        <attribute name="Діапазон температур">4 - 30 °С (крок 1 °С)</attribute>
+        <attribute name="Діапазон вологості">20 -90 % (крок 1 %)</attribute>
+        <attribute name="Потужність">2 кВт при запуску, 0.3 кВт робоча</attribute>
+        <attribute name="Комплектація">Лампа для освітлення, Конвекція, Подвійний енергозберігаючий склопакет, Осушувач, Дві решітки, Кварцова лампа, Вентилятор продувки (зміни повітря в камері), Резервуар для води, Блок керування</attribute>
+      </attributes>
+      <kit>
+
+      </kit>
+      <images>
+        <image position="1"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F0dcced72-9633-43fd-afbb-582980f69e96%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="2"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F642c98f9-f086-4077-815f-30963db2e4f4%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="3"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fd96143ca-9680-43e9-a014-a2007b17d5ae%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="4"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fb50293c2-5a16-4f2e-9fb0-15529404fb0a%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="5"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2F3ce8236c-6889-4f09-9230-5cfada69880a%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="6"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Ff47f1c84-f9f3-4090-a1ff-0d3ba99ba7b9%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="7"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fe0021f11-2031-49b8-939c-3679b3ca7335%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+        <image position="8"><url>https://images.weserv.nl/?url=e-c.storage.googleapis.com%2Fres%2Fe8edb9a9-788f-4c5f-8107-e113177b29b3%2Foriginal&amp;output=jpg&amp;q=90</url><alt>Кліматична камера CLIMATE TECH 40</alt></image>
+      </images>
+      <options>
+
+      </options>
+      <variants>
+        <variant id="64f83aa1-00c4-4b2e-9074-f2aa2eb0c60c">
+          <sku>CLIMATETECH40</sku>
+          <ean></ean>
+          <title>Default</title>
+          <price currency="UAH">161700.00</price>
+          <compareAtPrice></compareAtPrice>
+          <options></options>
+        </variant>
+      </variants>
+    </product>
     <product id="weblium:66c13d6d-1af9-4bf2-a032-ea7a1f4cd139" status="active">
       <sourceId>66c13d6d-1af9-4bf2-a032-ea7a1f4cd139</sourceId>
       <platform>Weblium</platform>

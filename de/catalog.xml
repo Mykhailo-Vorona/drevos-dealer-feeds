@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="DE" language="de" currency="EUR">
-  <generatedAt>2026-12-23T10:26:17.478Z</generatedAt>
+  <generatedAt>2026-12-24T10:14:49.975Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
-  <products count="11">
+  <products count="12">
     <product id="shopify:15864859492686" status="active">
       <sourceId>15864859492686</sourceId>
       <platform>Shopify</platform>
@@ -518,6 +518,77 @@ Lieferung und Support
           <price currency="EUR">1700.00</price>
           <compareAtPrice></compareAtPrice>
           <options><option name="Model">Big</option></options>
+        </variant>
+      </variants>
+    </product>
+    <product id="shopify:15865128321358" status="active">
+      <sourceId>15865128321358</sourceId>
+      <platform>Shopify</platform>
+      <modelKey>old-school-family</modelKey>
+      <handle>oldschool</handle>
+      <url>https://drevos.de/products/oldschool</url>
+      <title>Old School Family DREVOS – traditioneller Räucherofen, 140 L</title>
+      <vendor>DREVOS</vendor>
+      <productType>Traditioneller Räucherofen</productType>
+      <descriptionHtml>&lt;h2&gt;Old School Family DREVOS&lt;/h2&gt;&lt;p&gt;Traditioneller, nicht elektrischer und nicht automatischer Räucherofen. Temperatur, Zug und Rauch werden manuell an der Holzfeuerstelle geregelt.&lt;/p&gt;&lt;h3&gt;Technische Kerndaten&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kammervolumen: 140 L&lt;/li&gt;&lt;li&gt;Beladung pro Durchgang: 10–15 kg&lt;/li&gt;&lt;li&gt;Stromversorgung: nicht erforderlich&lt;/li&gt;&lt;li&gt;Material: Holzkorpus mit Edelstahl-Innenfläche&lt;/li&gt;&lt;li&gt;Rauchführung: Traditionelle Holzfeuerstelle&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Funktionen&lt;/h3&gt;&lt;p&gt;Heißräuchern, Kalträuchern und Trocknen.&lt;/p&gt;&lt;h3&gt;Lieferung und Support&lt;/h3&gt;&lt;p&gt;24 Monate Garantie und Hersteller-Support. Vorbereitung und Transport richten sich nach Modell, Verfügbarkeit und Zielland; den konkreten Termin bestätigen wir für die Bestellung.&lt;/p&gt;</descriptionHtml>
+      <descriptionText>Old School Family DREVOS
+Traditioneller, nicht elektrischer und nicht automatischer Räucherofen. Temperatur, Zug und Rauch werden manuell an der Holzfeuerstelle geregelt.
+Technische Kerndaten
+Kammervolumen: 140 L
+Beladung pro Durchgang: 10–15 kg
+Stromversorgung: nicht erforderlich
+Material: Holzkorpus mit Edelstahl-Innenfläche
+Rauchführung: Traditionelle Holzfeuerstelle
+Funktionen
+Heißräuchern, Kalträuchern und Trocknen.
+Lieferung und Support
+24 Monate Garantie und Hersteller-Support. Vorbereitung und Transport richten sich nach Modell, Verfügbarkeit und Zielland; den konkreten Termin bestätigen wir für die Bestellung.</descriptionText>
+      <categories><category>tradizini</category></categories>
+      <tags><tag>3-w-1</tag><tag>_badge_Tradycyjna</tag><tag>Old School Family</tag><tag>Polska</tag><tag>Seria: Tradycyjna</tag><tag>suszenie</tag><tag>tradycyjna</tag><tag>Wędzarnia tradycyjna</tag><tag>wędzenie na gorąco</tag><tag>wędzenie na zimno</tag></tags>
+      <attributes>
+        <attribute name="Fassungsvermögen der Kammer">100 l</attribute>
+        <attribute name="Einmalige Beladung">10–15 kg</attribute>
+        <attribute name="Betriebsarten">Heiß-/Kalträuchern + Trocknen</attribute>
+        <attribute name="Wärme- und Rauchquelle">Holzfeuerstelle</attribute>
+        <attribute name="Stromversorgung">Nicht erforderlich</attribute>
+        <attribute name="Steuerung">Manuell, ohne Automatik</attribute>
+        <attribute name="Material des Gehäuses">Lindenholz 16 mm + Beschichtung auf Wasserbasis</attribute>
+        <attribute name="Material der Kammer">Edelstahl</attribute>
+        <attribute name="Einsatzbereich">Garten oder Grundstück — gemäß örtlichen Vorschriften und Brandschutzregeln</attribute>
+        <attribute name="Außenmaße (B×T×H)">615 × 655 × 1255 mm</attribute>
+        <attribute name="Innenmaße (B×T×H)">375 × 315 × 850 mm</attribute>
+        <attribute name="Wand- / Isolierstärke">55 mm</attribute>
+        <attribute name="Garantie">1 Jahr</attribute>
+        <attribute name="Ebenen für Einlegeböden">2 Ebenen</attribute>
+      </attributes>
+      <kit>
+        <item name="Gehäuse Old School Family 100 l" quantity="1 Stk."/>
+        <item name="Traditionelle Holzfeuerstelle mit Rauchkanal" quantity="Im Lieferumfang"/>
+        <item name="Schornstein und Zugelemente" quantity="Im Lieferumfang"/>
+        <item name="Haken" quantity="15 Stk."/>
+        <item name="Querstangen" quantity="6 Stk."/>
+        <item name="Räucherchips für die erste Inbetriebnahme" quantity="Im Lieferumfang"/>
+        <item name="Anleitungen, Rezepte und Unterstützung durch Technologen" quantity="Im Lieferumfang"/>
+      </kit>
+      <images>
+        <image position="1"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-02-panel.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+        <image position="2"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-01-front.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+        <image position="3"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-03-interior.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+        <image position="4"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-04-side.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+        <image position="5"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-05-detail.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+        <image position="6"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-06-close.jpg?v=1780760534</url><alt>Old School Family DREVOS – traditioneller Räucherofen, 140 L</alt></image>
+      </images>
+      <options>
+        <option name="Model"><value>Old School Family</value></option>
+      </options>
+      <variants>
+        <variant id="59821269942606">
+          <sku>OLDSCHOOLFAMILY</sku>
+          <ean></ean>
+          <title>Old School Family</title>
+          <price currency="EUR">1000.00</price>
+          <compareAtPrice></compareAtPrice>
+          <options><option name="Model">Old School Family</option></options>
         </variant>
       </variants>
     </product>

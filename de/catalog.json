@@ -4,7 +4,7 @@
   "market": "DE",
   "language": "de",
   "currency": "EUR",
-  "generated_at": "2026-12-23T10:26:17.478Z",
+  "generated_at": "2026-12-24T10:14:49.975Z",
   "statuses": [
     "active",
     "deleted"
@@ -192,7 +192,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -384,7 +384,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -588,7 +588,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -775,7 +775,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -957,7 +957,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -1144,7 +1144,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -1322,7 +1322,187 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
+      "deleted_at": null
+    },
+    {
+      "id": "shopify:15865128321358",
+      "source_id": "15865128321358",
+      "market": "DE",
+      "language": "de",
+      "currency": "EUR",
+      "platform": "Shopify",
+      "scope": "smoker",
+      "status": "active",
+      "model_key": "old-school-family",
+      "handle": "oldschool",
+      "url": "https://drevos.de/products/oldschool",
+      "title": "Old School Family DREVOS – traditioneller Räucherofen, 140 L",
+      "vendor": "DREVOS",
+      "product_type": "Traditioneller Räucherofen",
+      "categories": [
+        "tradizini"
+      ],
+      "tags": [
+        "3-w-1",
+        "_badge_Tradycyjna",
+        "Old School Family",
+        "Polska",
+        "Seria: Tradycyjna",
+        "suszenie",
+        "tradycyjna",
+        "Wędzarnia tradycyjna",
+        "wędzenie na gorąco",
+        "wędzenie na zimno"
+      ],
+      "description_html": "<h2>Old School Family DREVOS</h2><p>Traditioneller, nicht elektrischer und nicht automatischer Räucherofen. Temperatur, Zug und Rauch werden manuell an der Holzfeuerstelle geregelt.</p><h3>Technische Kerndaten</h3><ul><li>Kammervolumen: 140 L</li><li>Beladung pro Durchgang: 10–15 kg</li><li>Stromversorgung: nicht erforderlich</li><li>Material: Holzkorpus mit Edelstahl-Innenfläche</li><li>Rauchführung: Traditionelle Holzfeuerstelle</li></ul><h3>Funktionen</h3><p>Heißräuchern, Kalträuchern und Trocknen.</p><h3>Lieferung und Support</h3><p>24 Monate Garantie und Hersteller-Support. Vorbereitung und Transport richten sich nach Modell, Verfügbarkeit und Zielland; den konkreten Termin bestätigen wir für die Bestellung.</p>",
+      "description_text": "Old School Family DREVOS\nTraditioneller, nicht elektrischer und nicht automatischer Räucherofen. Temperatur, Zug und Rauch werden manuell an der Holzfeuerstelle geregelt.\nTechnische Kerndaten\nKammervolumen: 140 L\nBeladung pro Durchgang: 10–15 kg\nStromversorgung: nicht erforderlich\nMaterial: Holzkorpus mit Edelstahl-Innenfläche\nRauchführung: Traditionelle Holzfeuerstelle\nFunktionen\nHeißräuchern, Kalträuchern und Trocknen.\nLieferung und Support\n24 Monate Garantie und Hersteller-Support. Vorbereitung und Transport richten sich nach Modell, Verfügbarkeit und Zielland; den konkreten Termin bestätigen wir für die Bestellung.",
+      "seo": {
+        "title": null,
+        "description": null
+      },
+      "attributes": [
+        {
+          "name": "Fassungsvermögen der Kammer",
+          "value": "100 l"
+        },
+        {
+          "name": "Einmalige Beladung",
+          "value": "10–15 kg"
+        },
+        {
+          "name": "Betriebsarten",
+          "value": "Heiß-/Kalträuchern + Trocknen"
+        },
+        {
+          "name": "Wärme- und Rauchquelle",
+          "value": "Holzfeuerstelle"
+        },
+        {
+          "name": "Stromversorgung",
+          "value": "Nicht erforderlich"
+        },
+        {
+          "name": "Steuerung",
+          "value": "Manuell, ohne Automatik"
+        },
+        {
+          "name": "Material des Gehäuses",
+          "value": "Lindenholz 16 mm + Beschichtung auf Wasserbasis"
+        },
+        {
+          "name": "Material der Kammer",
+          "value": "Edelstahl"
+        },
+        {
+          "name": "Einsatzbereich",
+          "value": "Garten oder Grundstück — gemäß örtlichen Vorschriften und Brandschutzregeln"
+        },
+        {
+          "name": "Außenmaße (B×T×H)",
+          "value": "615 × 655 × 1255 mm"
+        },
+        {
+          "name": "Innenmaße (B×T×H)",
+          "value": "375 × 315 × 850 mm"
+        },
+        {
+          "name": "Wand- / Isolierstärke",
+          "value": "55 mm"
+        },
+        {
+          "name": "Garantie",
+          "value": "1 Jahr"
+        },
+        {
+          "name": "Ebenen für Einlegeböden",
+          "value": "2 Ebenen"
+        }
+      ],
+      "kit": [
+        {
+          "name": "Gehäuse Old School Family 100 l",
+          "quantity": "1 Stk."
+        },
+        {
+          "name": "Traditionelle Holzfeuerstelle mit Rauchkanal",
+          "quantity": "Im Lieferumfang"
+        },
+        {
+          "name": "Schornstein und Zugelemente",
+          "quantity": "Im Lieferumfang"
+        },
+        {
+          "name": "Haken",
+          "quantity": "15 Stk."
+        },
+        {
+          "name": "Querstangen",
+          "quantity": "6 Stk."
+        },
+        {
+          "name": "Räucherchips für die erste Inbetriebnahme",
+          "quantity": "Im Lieferumfang"
+        },
+        {
+          "name": "Anleitungen, Rezepte und Unterstützung durch Technologen",
+          "quantity": "Im Lieferumfang"
+        }
+      ],
+      "options": [
+        {
+          "name": "Model",
+          "values": [
+            "Old School Family"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "position": 1,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-02-panel.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        },
+        {
+          "position": 2,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-01-front.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        },
+        {
+          "position": 3,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-03-interior.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        },
+        {
+          "position": 4,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-04-side.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        },
+        {
+          "position": 5,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-05-detail.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        },
+        {
+          "position": 6,
+          "src": "https://cdn.shopify.com/s/files/1/1039/9478/6126/files/oldschool-06-close.jpg?v=1780760534",
+          "alt": "Old School Family DREVOS – traditioneller Räucherofen, 140 L"
+        }
+      ],
+      "variants": [
+        {
+          "id": "59821269942606",
+          "sku": "OLDSCHOOLFAMILY",
+          "ean": null,
+          "title": "Old School Family",
+          "options": {
+            "Model": "Old School Family"
+          },
+          "price": "1000.00",
+          "compare_at_price": null
+        }
+      ],
+      "source_updated_at": "2026-12-24T11:15:11+01:00",
       "deleted_at": null
     },
     {
@@ -1526,7 +1706,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -1724,7 +1904,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -1929,7 +2109,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     },
     {
@@ -2101,7 +2281,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-23T11:32:02+01:00",
+      "source_updated_at": "2026-12-24T11:15:10+01:00",
       "deleted_at": null
     }
   ]

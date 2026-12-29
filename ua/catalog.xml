@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="UA" language="uk" currency="UAH">
-  <generatedAt>2026-12-28T11:52:40.549Z</generatedAt>
+  <generatedAt>2026-12-29T11:19:36.361Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
   <products count="20">
     <product id="weblium:626580fe-106f-42a7-a3ae-0eddaa9c2f26" status="active">

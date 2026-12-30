@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <drevosDealerFeed version="1.2" market="DE" language="de" currency="EUR">
-  <generatedAt>2026-12-29T11:19:36.361Z</generatedAt>
+  <generatedAt>2026-12-30T10:56:25.417Z</generatedAt>
   <statuses><status>active</status><status>deleted</status></statuses>
   <products count="12">
     <product id="shopify:15864859492686" status="active">
@@ -508,16 +508,16 @@ Lieferung und Support
         <image position="6"><url>https://cdn.shopify.com/s/files/1/1039/9478/6126/files/big-06-close.jpg?v=1780758152</url><alt>Großer elektrischer Räucherofen Big 484 L | DREVOS</alt></image>
       </images>
       <options>
-        <option name="Model"><value>Big</value></option>
+        <option name="Modell"><value>Groß</value></option>
       </options>
       <variants>
         <variant id="59820667306318">
           <sku>BIG</sku>
           <ean></ean>
-          <title>Big</title>
+          <title>Groß</title>
           <price currency="EUR">1700.00</price>
           <compareAtPrice></compareAtPrice>
-          <options><option name="Model">Big</option></options>
+          <options><option name="Modell">Groß</option></options>
         </variant>
       </variants>
     </product>

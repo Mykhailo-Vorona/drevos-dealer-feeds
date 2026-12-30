@@ -4,7 +4,7 @@
   "market": "DE",
   "language": "de",
   "currency": "EUR",
-  "generated_at": "2026-12-29T11:19:36.361Z",
+  "generated_at": "2026-12-30T10:56:25.417Z",
   "statuses": [
     "active",
     "deleted"
@@ -192,7 +192,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:00+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -384,7 +384,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -588,7 +588,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:00+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -775,7 +775,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -957,7 +957,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:00+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -1144,7 +1144,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -1271,9 +1271,9 @@
       ],
       "options": [
         {
-          "name": "Model",
+          "name": "Modell",
           "values": [
-            "Big"
+            "Groß"
           ]
         }
       ],
@@ -1314,15 +1314,15 @@
           "id": "59820667306318",
           "sku": "BIG",
           "ean": null,
-          "title": "Big",
+          "title": "Groß",
           "options": {
-            "Model": "Big"
+            "Modell": "Groß"
           },
           "price": "1700.00",
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:00+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -1502,7 +1502,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -1706,7 +1706,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -1904,7 +1904,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -2109,7 +2109,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:01+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     },
     {
@@ -2281,7 +2281,7 @@
           "compare_at_price": null
         }
       ],
-      "source_updated_at": "2026-12-29T12:20:00+01:00",
+      "source_updated_at": "2026-12-30T11:56:46+01:00",
       "deleted_at": null
     }
   ]
